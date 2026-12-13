@@ -2,7 +2,7 @@ name := """kafka-file-transformer"""
 
 version := "1.0"
 
-scalaVersion := "2.11.12"
+scalaVersion := "3.10.1"
 
 
 libraryDependencies ++= Seq(
